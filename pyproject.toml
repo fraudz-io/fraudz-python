@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fraudz"
+version = "0.1.0"
+description = "Official Python client for the Fraudz API: score leads, IPs and sessions, report outcomes and verify webhooks."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Fraudz", email = "hello@fraudz.io" }]
+keywords = ["fraud", "bot detection", "fake leads", "click fraud", "lead scoring", "fraudz"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Security",
+    "Typing :: Typed",
+]
+dependencies = ["httpx>=0.24,<1"]
+
+[project.urls]
+Homepage = "https://fraudz.io"
+Documentation = "https://fraudz.io/docs/"
+Source = "https://github.com/fraudz-io/fraudz-python"
+Changelog = "https://github.com/fraudz-io/fraudz-python/blob/main/CHANGELOG.md"
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "mypy>=1.10", "ruff>=0.5"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fraudz"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"
+
+[tool.mypy]
+strict = true
+files = ["src"]
