@@ -144,4 +144,10 @@ uv run pytest
 uv run ruff check src tests && uv run mypy
 ```
 
+## Releasing
+
+1. Update `src/fraudz/_version.py`, `pyproject.toml` and `CHANGELOG.md`.
+2. Commit, then tag and push: `git tag v0.1.1 && git push origin v0.1.1`.
+3. The Release workflow tests, builds and publishes to PyPI (trusted publishing, environment `pypi`).
+
 MIT licensed.
