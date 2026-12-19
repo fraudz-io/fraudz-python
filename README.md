@@ -141,7 +141,7 @@ Reuse one client for the life of your app: it keeps connections open.
 
 ## Links
 
-- API reference: https://fraudz.io/docs/#server-api
+- API reference: https://fraudz.io/docs/server-api/
 - OpenAPI description: https://fraudz.io/openapi.json
 - Support: hello@fraudz.io · Security reports: security@fraudz.io
 
