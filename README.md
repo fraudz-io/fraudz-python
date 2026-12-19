@@ -1,7 +1,16 @@
 # fraudz-python
 
-The official Python client for the [Fraudz](https://fraudz.io) API. Score leads, IPs and visits from your
-server, report which leads were real, and verify Fraudz webhooks.
+[![PyPI](https://img.shields.io/pypi/v/fraudz)](https://pypi.org/project/fraudz/)
+[![Python versions](https://img.shields.io/pypi/pyversions/fraudz)](https://pypi.org/project/fraudz/)
+[![CI](https://github.com/fraudz-io/fraudz-python/actions/workflows/ci.yml/badge.svg)](https://github.com/fraudz-io/fraudz-python/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/fraudz-io/fraudz-python/blob/main/LICENSE)
+
+The official Python client for [Fraudz](https://fraudz.io), which detects **AI bots, fake leads and click fraud**.
+Score leads, IPs and visits from your server from 0 to 100 with a reason for every point, report which leads
+were real, and verify Fraudz webhooks.
+
+Typical uses: screening sign-up and contact forms, keeping fake leads out of your CRM, sending only real leads
+to Google, Microsoft and Meta Ads, and spotting bot and AI-agent traffic.
 
 ```bash
 pip install fraudz
@@ -150,4 +159,4 @@ uv run ruff check src tests && uv run mypy
 2. Commit, then tag and push: `git tag v0.1.1 && git push origin v0.1.1`.
 3. The Release workflow tests, builds and publishes to PyPI (trusted publishing, environment `pypi`).
 
-MIT licensed.
+MIT licensed. Made by [Fraudz](https://fraudz.io) · hello@fraudz.io

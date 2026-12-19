@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-12-19)
+
+- Package details only: a clearer summary, keywords, classifiers (supported Python versions, asyncio, typed),
+  and links to the docs, API reference, issues, changelog and pricing. README badges. No code changes.
+
 ## 0.1.0 (2026-12-18)
 
 First release.
